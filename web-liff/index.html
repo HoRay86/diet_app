@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>熊控仔 - 飲控小幫手</title>
+    <!-- Favicon - 使用 data URI 避免 404 錯誤 -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐻</text></svg>" />
+    <!-- Content Security Policy - 允許連接到本地後端和 ngrok -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' data: http://localhost:3000 http://127.0.0.1:3000 https://ngrok.com https://*.ngrok-free.dev https://*.ngrok-free.app https://*.ngrok.io; connect-src 'self' http://localhost:3000 http://127.0.0.1:3000 ws://localhost:* wss://localhost:* https://ngrok.com https://*.ngrok-free.dev https://*.ngrok-free.app https://*.ngrok.io; img-src 'self' data: https: w3.org/svg/2000 https://ngrok.com; font-src 'self' data: https:;">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

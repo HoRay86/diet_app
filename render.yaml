@@ -1,0 +1,22 @@
+# Render 部署配置
+# 參考：https://render.com/docs/yaml-spec
+
+services:
+  - type: web
+    name: diet-tracker-api
+    env: node
+    buildCommand: npm install
+    startCommand: node server/src/server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      # 以下環境變數需要在 Render Dashboard 中設定：
+      # - LINE_CHANNEL_SECRET
+      # - LINE_CHANNEL_ACCESS_TOKEN
+      # - LIFF_ID
+      # - SUPABASE_URL
+      # - SUPABASE_ANON_KEY
+
+
